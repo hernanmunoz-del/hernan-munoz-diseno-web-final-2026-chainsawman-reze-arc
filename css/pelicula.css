@@ -1,0 +1,344 @@
+/* ========================================
+   PELICULA
+======================================== */
+
+
+
+
+/* ========================================
+   BANNER SUPERIOR
+======================================== */
+
+.banner-interno {
+    min-height: 420px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.banner-pelicula {
+    min-height: 420px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.82) 0%,
+            rgba(0, 0, 0, 0.55) 45%,
+            rgba(0, 0, 0, 0.18) 100%
+        ),
+        url("../img/pelicula/wp16127612-chainsaw-man-reze-4k-wallpapers.jpg");
+
+    background-size: cover;
+    background-position: center 42%;
+    background-repeat: no-repeat;
+}
+
+
+
+.banner-interno h1 {
+    font-size: 58px;
+
+    margin-bottom: 12px;
+}
+
+
+.banner-interno-texto > p:last-child {
+    max-width: 600px;
+
+    color: #dddddd;
+
+    font-size: 17px;
+}
+
+
+
+
+.miga a:hover {
+    color: #c3202b;
+}
+
+
+/* ========================================
+   ESTRUCTURA PRINCIPAL
+======================================== */
+
+
+
+
+.contenido-interno {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 55px;
+}
+
+
+.contenido-principal {
+    width: 70%;
+}
+
+
+.aside-interno {
+    width: 30%;
+
+    background-color: #171717;
+
+    border: 1px solid #292929;
+
+    padding: 28px;
+
+    position: sticky;
+
+    top: 25px;
+}
+
+
+/* ========================================
+   BLOQUES DE TEXTO
+======================================== */
+
+.bloque-texto {
+    margin-bottom: 45px;
+}
+
+
+.bloque-texto h2 {
+    font-size: 37px;
+
+    line-height: 1.1;
+
+    margin-bottom: 22px;
+}
+
+
+.bloque-texto p {
+    color: #c7c7c7;
+
+    margin-bottom: 16px;
+
+    max-width: 800px;
+}
+
+
+/* ========================================
+   IMAGEN PRINCIPAL
+======================================== */
+
+.imagen-horizontal {
+    margin: 35px 0 50px;
+}
+
+
+.imagen-horizontal img {
+    width: 100%;
+
+    height: 430px;
+
+    object-fit: cover;
+
+    border-radius: 16px;
+}
+
+
+/* ========================================
+   GALERIA
+======================================== */
+
+.galeria-pelicula {
+    display: flex;
+
+    gap: 15px;
+
+    margin: 35px 0 55px;
+}
+
+
+.galeria-pelicula img {
+    width: 33.33%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    border: 1px solid #292929;
+}
+
+
+/* ========================================
+   ASIDE
+======================================== */
+
+.aside-interno h3 {
+    font-size: 20px;
+
+    margin-bottom: 22px;
+}
+
+
+
+
+
+
+
+.datos-lista span {
+    color: #888888;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+
+.datos-lista strong {
+    color: #f2f2f2;
+
+    font-size: 14px;
+
+    margin-top: 4px;
+}
+
+
+.aside-imagen {
+    margin: 25px 0;
+}
+
+
+.aside-imagen img {
+    width: 100%;
+
+    border-radius: 10px;
+}
+
+
+.aside-enlaces {
+    margin-top: 25px;
+}
+
+
+.aside-enlaces a {
+    display: block;
+
+    padding: 10px 0;
+
+    color: #bdbdbd;
+
+    border-bottom: 1px solid #292929;
+
+    font-size: 13px;
+}
+
+
+.aside-enlaces a:hover {
+    color: #c3202b;
+}
+
+
+/* ========================================
+   CTA FINAL
+======================================== */
+
+.cta-interno p {
+    font-weight: 600;
+    color: white;
+}
+
+.cta-interno a {
+    font-weight: 600;
+}
+
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+
+@media screen and (max-width: 900px) {
+
+    .banner-interno,
+    .banner-pelicula {
+        min-height: 280px;
+        padding: 40px 0;
+    }
+
+    .banner-interno h1 {
+        font-size: 34px;
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    .banner-interno-texto > p:last-child {
+        font-size: 16px;
+    }
+
+    .contenido-interno {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contenido-principal,
+    .aside-interno {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .aside-interno {
+        position: static;
+        padding: 20px;
+    }
+
+    .bloque-texto {
+        margin-bottom: 30px;
+    }
+
+    .bloque-texto h2 {
+        font-size: 28px;
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    .imagen-horizontal {
+        margin: 24px 0 30px;
+    }
+
+    .imagen-horizontal img {
+        width: 100%;
+        height: auto;
+    }
+
+    .galeria-pelicula {
+        flex-direction: column;
+        gap: 16px;
+        margin: 24px 0 30px;
+    }
+
+    .galeria-pelicula img {
+        width: 100%;
+        height: auto;
+    }
+
+    .aside-imagen img {
+        width: 100%;
+        height: auto;
+    }
+}
